@@ -426,7 +426,8 @@ actor_reqs    =
 
 [borders]
 ; Base border radius from city.
-radius_sq_city = 17
+; Update to 22 to accompany increase in city size, Will, 7/28/2026
+radius_sq_city = 22
 
 ; Border radius square increased by this amount / point of city size
 size_effect    = 1
