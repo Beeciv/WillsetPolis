@@ -323,51 +323,64 @@ reqs   =
     { "type", "name", "range"
       "Gov", "Democracy", "Player"
     }
-
+; Updated for larger cities to five units -- Will M, 7/28
 [effect_upkeep_free_units_anarchy]
 type    = "Unit_Upkeep_Free_Per_City"
-value	= 3
+value	= 5
 reqs   =
     { "type", "name", "range"
       "Gov", "Anarchy", "Player"
       "OutputType", "Shield", "Local"
     }
-
+; Updated for larger cities to five units -- Will M, 7/28
 [effect_upkeep_free_units_despotism]
 type    = "Unit_Upkeep_Free_Per_City"
-value	= 3
+value	= 5
 reqs   =
     { "type", "name", "range"
       "Gov", "Despotism", "Player"
       "OutputType", "Shield", "Local"
     }
 
+; Updated for larger cities to five units -- Will M, 7/28
 [effect_upkeep_free_units_monarchy]
 type    = "Unit_Upkeep_Free_Per_City"
-value	= 3
+value	= 5
 reqs   =
     { "type", "name", "range"
       "Gov", "Monarchy", "Player"
       "OutputType", "Shield", "Local"
     }
 
+; Updated for larger cities to five units -- Will M, 7/28
 [effect_upkeep_free_units_communism]
 type    = "Unit_Upkeep_Free_Per_City"
-value	= 3
+value	= 5
 reqs   =
     { "type", "name", "range"
       "Gov", "Communism", "Player"
       "OutputType", "Shield", "Local"
     }
 
+; Updated for larger cities to two units -- Will M, 7/28
 ; Switch Republic to get one free unit
 ; Will, 6/15/2024
 [effect_upkeep_free_units_republic]
 type    = "Unit_Upkeep_Free_Per_City"
-value	= 1
+value	= 2
 reqs   =
     { "type", "name", "range"
       "Gov", "Republic", "Player"
+      "OutputType", "Shield", "Local"
+    }
+
+; enable one free unit for democracy -- Will M, 7/28
+[effect_upkeep_free_units_democracy]
+type    = "Unit_Upkeep_Free_Per_City"
+value	= 1
+reqs   =
+    { "type", "name", "range"
+      "Gov", "Democracy", "Player"
       "OutputType", "Shield", "Local"
     }
 
