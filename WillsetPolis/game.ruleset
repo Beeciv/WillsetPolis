@@ -733,7 +733,7 @@ set =
 	  "techpenalty", 0
 	  "foodbox", 50
 	  "citymindist", 4
-	  "trademindist", 1
+	  "trademindist", 8
 	  "rapturedelay", 2
 	  "barbarians", "HORDES"
 	  "onsetbarbs", 65
