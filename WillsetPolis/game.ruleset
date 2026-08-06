@@ -715,13 +715,14 @@ colorlist =
 ;     }
 
 ; Default settings for Willset Polis
-; Updated 7/28/2026
+; Updated 8/6/2026
+; Pay attention to: onsetbarb -- go back to 60?
 set =
     { "name", "value"
-      "aifill", 16
+      "aifill", 20
 	  "nationset", "all"
 	  "trading_tech", "ENABLED"
-	  "size", 8
+	  "size", 10
 	  "huts", 100
 	  "temperature", 45
 	  "wetness", 30
@@ -735,7 +736,7 @@ set =
 	  "trademindist", 1
 	  "rapturedelay", 2
 	  "barbarians", "HORDES"
-	  "onsetbarbs", 80
+	  "onsetbarbs", 65
 	  "airliftingstyle", "FROM_ALLIES|TO_ALLIES"
 	  "endspaceship", "DISABLED"
 	  "allowtake", "HAhadOob"
