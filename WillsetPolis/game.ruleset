@@ -18,7 +18,7 @@ name = _("Will ruleset")
 
 ; Summary of the ruleset
 summary = _("\
-You are playing with WillsetMelee, a combat-focused variant of the classic Willset. This ruleset is similar to the classic one, though note that cities grow more quickly.\
+You are playing with WillsetPolis, with larger city radii, culture mechanics, and enhanced combat.\
 ")
 
 ; Detailed description
@@ -46,7 +46,8 @@ global_init_buildings="Palace"
 
 [civstyle]
 ; Value added to city pollution
-base_pollution   = -20
+; Change to -30 from -20 to account for larger city radius -- Will, 8/14/2026
+base_pollution   = -30
 
 ; Cost in luxuries of making one citizen happier
 happy_cost       = 2
@@ -717,6 +718,7 @@ colorlist =
 ; Default settings for Willset Polis
 ; Updated 8/6/2026
 ; Pay attention to: onsetbarb -- go back to 60?
+; trademindist updated to help ai
 set =
     { "name", "value"
       "aifill", 20

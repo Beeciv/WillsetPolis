@@ -1474,9 +1474,11 @@ reqs	=
       "Building", "Solar Plant", "City", FALSE
     }
 
+; Change from 66% to 75% to reflect larger city radius
+; WILL, 8-14-26
 [effect_recycling_center]
 type    = "Pollu_Prod_Pct"
-value	= -66
+value	= -75
 reqs	=
     { "type", "name", "range", "present"
       "Building", "Recycling Center", "City", TRUE
@@ -1492,9 +1494,10 @@ reqs	=
 ; other than addition...)
 
 ; Factory and no Mfg. Plant: Solar Plant saves 50%, less than 66%; add 16%
+; CHANGE to -25 to reflect change in recycling center, WILL, 8-14-2026
 [effect_recycling_center_1]
 type    = "Pollu_Prod_Pct"
-value	= -16
+value	= -25
 reqs	=
     { "type", "name", "range", "present"
       "Building", "Recycling Center", "City", TRUE
@@ -1516,9 +1519,10 @@ reqs	=
     }
 
 ; Neither Factory nor Mfg. Plant: Solar Plant saves 0%; add 66%
+; CHANGE to 75%, WILL, 8-14-2026
 [effect_recycling_center_3]
 type    = "Pollu_Prod_Pct"
-value	= -66
+value	= -75
 reqs	=
     { "type", "name", "range", "present"
       "Building", "Recycling Center", "City", TRUE
