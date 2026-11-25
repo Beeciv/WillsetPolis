@@ -50,7 +50,7 @@ aggressive_max = 90
 aggressive_default = 20
 
 ; Please keep [ruledit] section in sync with these includes
-*include "nation/brunswick.ruleset"
+; *include "nation/brunswick.ruleset"
 *include "default/nationlist.ruleset"
 
 ; Two barbarian nations, Land and Sea barbarians, needed
