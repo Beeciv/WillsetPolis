@@ -1682,6 +1682,9 @@ The Ironclad is an armored ship that is\
 
 ; Destroyer now has 5 attack
 ; Will, 9/25/2022
+
+; Destroyer now costs 50 instead of 60
+; Will, 12/22/2026
 [unit_destroyer]
 name          = _("Destroyer")
 class         = "Sea"
@@ -1693,7 +1696,7 @@ sound_move    = "m_destroyer"
 sound_move_alt = "m_generic"
 sound_fight   = "f_destroyer"
 sound_fight_alt = "f_generic"
-build_cost    = 60
+build_cost    = 50
 pop_cost      = 0
 attack        = 5
 defense       = 4
