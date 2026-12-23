@@ -1333,8 +1333,9 @@ sound		= "w_great_library"
 sound_alt	= "w_generic"
 ; Updated Great Library description
 ; Willmo3, 7/11/2023
+; Will, 12/22/2026
 helptext	= _("\
-The civilization which builds the Great Library gets a 100% bonus to science output in all cities with libraries.\
+The civilization which builds the Great Library gets a 50% bonus to science output in all cities with libraries.\
 ")
 
 ; Switch great wall to never be obsoleted.
