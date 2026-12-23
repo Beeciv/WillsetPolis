@@ -635,19 +635,22 @@ effects        = "ReducePopulation", "Fallout"
 ; Trade UNNERFED.
 ; However, only provides science bonus.
 ; Will, 2/26/2023
+
+; Trade nerfed, 25% off continental, 50% off intercontinental.
+; Will, 12/22/2026
 [trade]
 settings =
   { "type",       "pct", "cancelling", "bonus"
-    "National",   100,   "Cancel",     "Science"
-    "NationalIC", 200,   "Cancel",     "Science"
-    "IN",         200,   "Cancel",     "Science"
-    "INIC",       400,   "Cancel",     "Science"
-    "Ally",       200,   "Cancel",     "Science"
-    "AllyIC",     400,   "Cancel",     "Science"
-    "Enemy",      200,   "Cancel",     "Science"
-    "EnemyIC",    400,   "Cancel",     "Science"
-    "Team",       200,   "Cancel",     "Science"
-    "TeamIC",     400,   "Cancel",     "Science"
+    "National",   75,   "Cancel",     "Science"
+    "NationalIC", 100,   "Cancel",     "Science"
+    "IN",         150,   "Cancel",     "Science"
+    "INIC",       200,   "Cancel",     "Science"
+    "Ally",       150,   "Cancel",     "Science"
+    "AllyIC",     200,   "Cancel",     "Science"
+    "Enemy",      150,   "Cancel",     "Science"
+    "EnemyIC",    200,   "Cancel",     "Science"
+    "Team",       150,   "Cancel",     "Science"
+    "TeamIC",     200,   "Cancel",     "Science"
   }
 
 [playercolors]
