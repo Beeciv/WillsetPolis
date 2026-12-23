@@ -1815,6 +1815,9 @@ The Battleship is the supreme naval unit with\
  excellent offensive and defensive values.\
 ")
 
+; submarine cost increased to 80, attack reduced to 10.
+; Goal: keep submarine late-game viable without crowding out other units.
+; Will, 12-22-2026  
 [unit_submarine]
 name          = _("Submarine")
 class         = "Sea"
@@ -1826,9 +1829,9 @@ sound_move    = "m_submarine"
 sound_move_alt = "m_generic"
 sound_fight   = "f_submarine"
 sound_fight_alt = "f_generic"
-build_cost    = 50
+build_cost    = 80
 pop_cost      = 0
-attack        = 12
+attack        = 10
 defense       = 2
 hitpoints     = 30
 firepower     = 2
