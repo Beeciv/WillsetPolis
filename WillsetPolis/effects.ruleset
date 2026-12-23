@@ -196,14 +196,16 @@ reqs	=
       "OutputType", "Trade", "Local"
     }
 
-[effect_corruption_democracy0]
-type    = "Output_Waste"
-value   = 15
-reqs    =
-    { "type", "name", "range"
-      "Gov", "Democracy", "Player"
-      "OutputType", "Trade", "Local"
-    }
+; Cut democracy corruption to 0%.
+; Will, 12/22/2026
+; [effect_corruption_democracy0]
+; type    = "Output_Waste"
+; value   = 15
+; reqs    =
+;    { "type", "name", "range"
+;      "Gov", "Democracy", "Player"
+;      "OutputType", "Trade", "Local"
+;    }
 
 ; NOTE: vastly lower output waste by distance is democracy's big win.
 ; As your nation becomes bigger, this becomes more important.
