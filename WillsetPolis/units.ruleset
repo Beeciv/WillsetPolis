@@ -2279,11 +2279,13 @@ helptext      = _("\
 The Freight unit replaces the Caravan, and moves at twice the speed.\
 ")
 
+; Explorer no longer obsoleted
+; Will, 12/22/2026
 [unit_explorer]
 name          = _("Explorer")
 class         = "Land"
 tech_req      = "Seafaring"
-obsolete_by   = "Partisan"
+obsolete_by   = "None"
 graphic       = "u.explorer"
 graphic_alt   = "-"
 sound_move    = "m_explorer"
