@@ -628,9 +628,11 @@ reqs	=
       "Gov", "Monarchy",  "Player"
     }
 
+; Reduced martial law max under communism.
+; Will, 12/23/2026
 [effect_martial_law_max_3]
 type    = "Martial_Law_Max"
-value   = 3
+value   = 2
 reqs	=
     { "type",       "name",      "range"
       "Gov", "Communism", "Player"

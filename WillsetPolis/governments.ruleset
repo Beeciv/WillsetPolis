@@ -120,6 +120,8 @@ Monarchy suffers the same small amount of corruption that\
  the Republic does.\
 ")
 
+; Update Communism description
+; Will, 12/23/2026
 ;------------------------------------------------------------------------
 [government_communism]
 
@@ -142,6 +144,9 @@ A Communist government is based on the ideal that all people are\
 Under Communism, corruption does not vary by distance from\
  the capital; all cities (including the capital) have a modest amount\
  of corruption.\
+"), _("\
+Note that in Communism, each unit imposes 2 martial law, but only two units may impose martial law.\
+Therefore, four citizens may be made content by martial law under Communism.\
 ")
 
 ;------------------------------------------------------------------------
